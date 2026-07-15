@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <link rel="stylesheet" href="_ds/matchlab-media-design-system-4c2f9014-1134-4e37-9caf-87a1db967c91/tokens/colors.css">
+  <link rel="stylesheet" href="_ds/matchlab-media-design-system-4c2f9014-1134-4e37-9caf-87a1db967c91/tokens/fonts.css">
+  <link rel="stylesheet" href="_ds/matchlab-media-design-system-4c2f9014-1134-4e37-9caf-87a1db967c91/tokens/typography.css">
+  <link rel="stylesheet" href="_ds/matchlab-media-design-system-4c2f9014-1134-4e37-9caf-87a1db967c91/tokens/spacing.css">
+  <link rel="stylesheet" href="_ds/matchlab-media-design-system-4c2f9014-1134-4e37-9caf-87a1db967c91/styles.css">
+  <script src="_ds/matchlab-media-design-system-4c2f9014-1134-4e37-9caf-87a1db967c91/_ds_bundle.js"></script>
+  <script src="./image-slot.js"></script>
+  <style>
+    * { box-sizing: border-box; }
+    html, body { margin: 0; }
+    body { background: var(--surface-page); font-family: var(--font-body); }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { color: var(--accent-hi); }
+    .gallery-item { break-inside: avoid; margin-bottom: 20px; position: relative; border-radius: var(--radius-md); overflow: hidden; border: 1px solid var(--border-subtle); }
+    .gallery-item image-slot { width: 100%; height: 100%; display: block; }
+    .gallery-tag { position: absolute; top: 14px; left: 14px; z-index: 2; pointer-events: none; }
+    .gallery-note { font: var(--text-body-md); color: var(--text-muted); margin: 0 0 32px; max-width: 640px; }
+    .gallery[data-hide-tags="true"] .gallery-tag { display: none; }
+    @media (max-width: 1100px) { .gallery { column-count: 3 !important; } }
+    @media (max-width: 760px) { .gallery { column-count: 2 !important; } }
+  </style>
+</helmet>
+
+<div style="position:relative; z-index:1; background:var(--surface-page);" data-screen-label="Work">
+
+  <nav style="display:flex; align-items:center; justify-content:space-between; padding:24px 64px; border-bottom:1px solid var(--border-subtle); position:sticky; top:0; background:rgba(10,11,13,0.85); backdrop-filter:blur(8px); z-index:10;">
+    <a href="index.html" style="font:800 1.4rem/1 var(--font-display); color:var(--text-primary); text-transform:uppercase;">MatchLab<span style="color:var(--accent);">.</span></a>
+    <div style="display:flex; gap:32px; font:var(--text-label-md); color:var(--text-secondary); letter-spacing:var(--tracking-wide); text-transform:uppercase;">
+      <a href="index.html" style="color:var(--text-secondary);">Home</a>
+      <a href="plans.html" style="color:var(--text-secondary);">Plans</a>
+      <a href="work.html" style="color:var(--text-primary);">Work</a>
+    </div>
+    <a href="contact.html"><x-import component-from-global-scope="MatchLabMediaDesignSystem_4c2f90.Button" variant="outline" size="sm" hint-size="100px,40px">Enquire</x-import></a>
+  </nav>
+
+  <section style="position:relative; overflow:hidden; background:var(--ml-black); padding:96px 64px 72px;">
+    <div style="position:absolute; inset:0; background:radial-gradient(ellipse 900px 500px at 15% 110%, rgba(200,53,61,0.30), transparent 60%), radial-gradient(ellipse 700px 400px at 85% -10%, rgba(232,166,61,0.14), transparent 60%);"></div>
+    <div style="position:relative; max-width:720px;">
+      <span style="font:var(--text-label-md); color:var(--ml-crimson-hi); letter-spacing:var(--tracking-wider); text-transform:uppercase;">Our Work</span>
+      <h1 style="font:var(--text-display-xl); color:var(--text-primary); text-transform:uppercase; margin:16px 0 0;">From The Weekend.</h1>
+      <div style="width:72px; height:4px; background:var(--accent); margin-top:24px;"></div>
+      <p style="font:var(--text-body-lg); color:var(--text-secondary); margin:24px 0 0; max-width:560px;">Matchday graphics and sideline photography, produced week to week for clubs across the region.</p>
+    </div>
+  </section>
+
+  <section style="background:var(--surface-page); padding:80px 64px 96px;">
+    <p class="gallery-note">This is a sample selection — drag your own photos or graphics onto any tile below to swap what's shown.</p>
+    <div class="gallery" data-hide-tags="{{ hideTagsAttr }}" style="column-count: {{ galleryColumns }}; column-gap: 20px;">
+      <div class="gallery-item" style="aspect-ratio:4/5;">
+        <image-slot id="work-1" shape="rect" src="assets/work/week10-100games.jpg" placeholder="100 premier games milestone graphic"></image-slot>
+        <div class="gallery-tag"><x-import component-from-global-scope="MatchLabMediaDesignSystem_4c2f90.Badge" tone="win" hint-size="90px,26px">Milestone</x-import></div>
+      </div>
+      <div class="gallery-item" style="aspect-ratio:3/4;">
+        <image-slot id="work-2" shape="rect" src="assets/photo/photo-4.jpg" placeholder="Sideline matchday photography"></image-slot>
+        <div class="gallery-tag"><x-import component-from-global-scope="MatchLabMediaDesignSystem_4c2f90.Badge" tone="neutral" hint-size="100px,26px">Photography</x-import></div>
+      </div>
+      <div class="gallery-item" style="aspect-ratio:4/5;">
+        <image-slot id="work-3" shape="rect" src="assets/work/week5-results.jpg" placeholder="Match result graphic"></image-slot>
+        <div class="gallery-tag"><x-import component-from-global-scope="MatchLabMediaDesignSystem_4c2f90.Badge" tone="win" hint-size="80px,26px">Result</x-import></div>
+      </div>
+      <div class="gallery-item" style="aspect-ratio:1/1;">
+        <image-slot id="work-4" shape="rect" src="assets/work/eastside-blackferns.jpg" placeholder="Player feature graphic"></image-slot>
+        <div class="gallery-tag"><x-import component-from-global-scope="MatchLabMediaDesignSystem_4c2f90.Badge" tone="accent" hint-size="110px,26px">Player Feature</x-import></div>
+      </div>
+      <div class="gallery-item" style="aspect-ratio:3/4;">
+        <image-slot id="work-5" shape="rect" src="assets/photo/photo-7.jpg" placeholder="Matchday photography, autumn light"></image-slot>
+        <div class="gallery-tag"><x-import component-from-global-scope="MatchLabMediaDesignSystem_4c2f90.Badge" tone="neutral" hint-size="100px,26px">Photography</x-import></div>
+      </div>
+      <div class="gallery-item" style="aspect-ratio:4/5;">
+        <image-slot id="work-6" shape="rect" src="assets/work/week1-title.jpg" placeholder="Weekly title page graphic"></image-slot>
+        <div class="gallery-tag"><x-import component-from-global-scope="MatchLabMediaDesignSystem_4c2f90.Badge" tone="info" hint-size="90px,26px">Matchday</x-import></div>
+      </div>
+      <div class="gallery-item" style="aspect-ratio:1/1;">
+        <image-slot id="work-7" shape="rect" src="assets/photo/photo-8.jpg" placeholder="Ruck contest photography"></image-slot>
+        <div class="gallery-tag"><x-import component-from-global-scope="MatchLabMediaDesignSystem_4c2f90.Badge" tone="neutral" hint-size="100px,26px">Photography</x-import></div>
+      </div>
+      <div class="gallery-item" style="aspect-ratio:4/5;">
+        <image-slot id="work-8" shape="rect" src="assets/work/eastside-wahine.jpg" placeholder="Player milestone graphic"></image-slot>
+        <div class="gallery-tag"><x-import component-from-global-scope="MatchLabMediaDesignSystem_4c2f90.Badge" tone="win" hint-size="100px,26px">Milestone</x-import></div>
+      </div>
+      <div class="gallery-item" style="aspect-ratio:3/4;">
+        <image-slot id="work-9" shape="rect" src="assets/work/week1-milestone-ethan.jpg" placeholder="Player milestone graphic"></image-slot>
+        <div class="gallery-tag"><x-import component-from-global-scope="MatchLabMediaDesignSystem_4c2f90.Badge" tone="win" hint-size="100px,26px">Milestone</x-import></div>
+      </div>
+      <div class="gallery-item" style="aspect-ratio:4/5;">
+        <image-slot id="work-10" shape="rect" src="assets/photo/photo-1.jpg" placeholder="Matchday photography, warm-up"></image-slot>
+        <div class="gallery-tag"><x-import component-from-global-scope="MatchLabMediaDesignSystem_4c2f90.Badge" tone="neutral" hint-size="100px,26px">Photography</x-import></div>
+      </div>
+      <div class="gallery-item" style="aspect-ratio:1/1;">
+        <image-slot id="work-11" shape="rect" src="assets/work/week10-title.jpg" placeholder="Weekly title page graphic"></image-slot>
+        <div class="gallery-tag"><x-import component-from-global-scope="MatchLabMediaDesignSystem_4c2f90.Badge" tone="info" hint-size="90px,26px">Matchday</x-import></div>
+      </div>
+      <div class="gallery-item" style="aspect-ratio:4/5;">
+        <image-slot id="work-12" shape="rect" src="assets/photo/photo-9.jpg" placeholder="Matchday photography"></image-slot>
+        <div class="gallery-tag"><x-import component-from-global-scope="MatchLabMediaDesignSystem_4c2f90.Badge" tone="neutral" hint-size="100px,26px">Photography</x-import></div>
+      </div>
+      <div class="gallery-item" style="aspect-ratio:3/4;">
+        <image-slot id="work-13" shape="rect" src="assets/work/week5-title.jpg" placeholder="Weekly title page graphic"></image-slot>
+        <div class="gallery-tag"><x-import component-from-global-scope="MatchLabMediaDesignSystem_4c2f90.Badge" tone="info" hint-size="90px,26px">Matchday</x-import></div>
+      </div>
+      <div class="gallery-item" style="aspect-ratio:4/5;">
+        <image-slot id="work-14" shape="rect" src="assets/photo/photo-2.jpg" placeholder="Matchday photography, defensive line"></image-slot>
+        <div class="gallery-tag"><x-import component-from-global-scope="MatchLabMediaDesignSystem_4c2f90.Badge" tone="neutral" hint-size="100px,26px">Photography</x-import></div>
+      </div>
+      <div class="gallery-item" style="aspect-ratio:1/1;">
+        <image-slot id="work-15" shape="rect" src="assets/work/eastside-munster.jpg" placeholder="Team feature graphic"></image-slot>
+        <div class="gallery-tag"><x-import component-from-global-scope="MatchLabMediaDesignSystem_4c2f90.Badge" tone="accent" hint-size="110px,26px">Player Feature</x-import></div>
+      </div>
+    </div>
+  </section>
+
+  <footer style="background:var(--ml-black); border-top:1px solid var(--border-subtle); padding:64px;">
+    <div style="display:flex; justify-content:space-between; align-items:flex-end; flex-wrap:wrap; gap:32px;">
+      <div>
+        <div style="font:800 1.8rem/1 var(--font-display); color:var(--text-primary); text-transform:uppercase;">MatchLab<span style="color:var(--accent);">.</span></div>
+        <p style="font:var(--text-body-sm); color:var(--text-muted); margin-top:8px;">Quality. Professionalism. Loyalty.</p>
+      </div>
+      <div style="display:flex; gap:32px; font:var(--text-label-md); color:var(--text-secondary); letter-spacing:var(--tracking-wide); text-transform:uppercase;">
+        <a href="index.html" style="color:var(--text-secondary);">Home</a>
+        <a href="plans.html" style="color:var(--text-secondary);">Plans</a>
+        <a href="work.html" style="color:var(--text-secondary);">Work</a>
+      </div>
+      <a href="contact.html"><x-import component-from-global-scope="MatchLabMediaDesignSystem_4c2f90.Button" variant="solid" size="lg" hint-size="260px,56px">Start The Conversation</x-import></a>
+    </div>
+  </footer>
+
+</div>
+
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{
+  &quot;columns&quot;: { &quot;editor&quot;: &quot;range&quot;, &quot;default&quot;: 4, &quot;min&quot;: 2, &quot;max&quot;: 5, &quot;step&quot;: 1, &quot;tsType&quot;: &quot;number&quot;, &quot;section&quot;: &quot;Gallery&quot; },
+  &quot;showTags&quot;: { &quot;editor&quot;: &quot;boolean&quot;, &quot;default&quot;: true, &quot;tsType&quot;: &quot;boolean&quot;, &quot;section&quot;: &quot;Gallery&quot; }
+}">
+class Component extends DCLogic {
+  renderVals() {
+    const columns = this.props.columns ?? 4;
+    const showTags = this.props.showTags ?? true;
+    return {
+      galleryColumns: columns,
+      hideTagsAttr: showTags ? 'false' : 'true',
+    };
+  }
+}
+
+</script>
+<template id="__bundler_thumbnail"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200"><rect width="200" height="200" fill="#0a0b0d"/><text x="100" y="115" font-family="Georgia, serif" font-size="64" font-weight="800" fill="#e8a63d" text-anchor="middle">M.</text></svg></template>
+</body>
+</html>

@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <link rel="stylesheet" href="_ds/matchlab-media-design-system-4c2f9014-1134-4e37-9caf-87a1db967c91/tokens/colors.css">
+  <link rel="stylesheet" href="_ds/matchlab-media-design-system-4c2f9014-1134-4e37-9caf-87a1db967c91/tokens/fonts.css">
+  <link rel="stylesheet" href="_ds/matchlab-media-design-system-4c2f9014-1134-4e37-9caf-87a1db967c91/tokens/typography.css">
+  <link rel="stylesheet" href="_ds/matchlab-media-design-system-4c2f9014-1134-4e37-9caf-87a1db967c91/tokens/spacing.css">
+  <link rel="stylesheet" href="_ds/matchlab-media-design-system-4c2f9014-1134-4e37-9caf-87a1db967c91/styles.css">
+  <script src="_ds/matchlab-media-design-system-4c2f9014-1134-4e37-9caf-87a1db967c91/_ds_bundle.js"></script>
+  <style>
+    * { box-sizing: border-box; }
+    html, body { margin: 0; }
+    body { background: var(--surface-page); font-family: var(--font-body); }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { color: var(--accent-hi); }
+  </style>
+</helmet>
+
+<div style="position:relative; z-index:1; background:var(--surface-page);" data-screen-label="Home">
+
+  <nav style="display:flex; align-items:center; justify-content:space-between; padding:24px 64px; border-bottom:1px solid var(--border-subtle); position:sticky; top:0; background:rgba(10,11,13,0.85); backdrop-filter:blur(8px); z-index:10;">
+    <a href="index.html" style="font:800 1.4rem/1 var(--font-display); color:var(--text-primary); text-transform:uppercase;">MatchLab<span style="color:var(--accent);">.</span></a>
+    <div style="display:flex; gap:32px; font:var(--text-label-md); color:var(--text-secondary); letter-spacing:var(--tracking-wide); text-transform:uppercase;">
+      <a href="index.html" style="color:var(--text-primary);">Home</a>
+      <a href="plans.html" style="color:var(--text-secondary);">Plans</a>
+      <a href="work.html" style="color:var(--text-secondary);">Work</a>
+    </div>
+    <a href="contact.html"><x-import component-from-global-scope="MatchLabMediaDesignSystem_4c2f90.Button" variant="outline" size="sm" hint-size="100px,40px">Enquire</x-import></a>
+  </nav>
+
+  <section style="position:relative; overflow:hidden; padding:0; min-height:640px; display:flex; align-items:flex-end; background:var(--ml-black);">
+    <div style="position:absolute; inset:0; background:radial-gradient(ellipse 1100px 700px at 12% 100%, rgba(200,53,61,0.30), transparent 60%), radial-gradient(ellipse 900px 600px at 90% 0%, rgba(232,166,61,0.22), transparent 62%);"></div>
+    <div style="position:relative; max-width:780px; display:flex; flex-direction:column; gap:24px; padding:96px 64px 96px;">
+      <span style="font:var(--text-label-md); color:var(--accent); letter-spacing:var(--tracking-wider); text-transform:uppercase;">Amateur Sport, Pro Content</span>
+      <h1 style="font:var(--text-display-xl); color:var(--text-primary); text-transform:uppercase; margin:0; text-shadow:0 0 40px rgba(232,166,61,0.35), 0 8px 32px rgba(0,0,0,0.6);">Look The Part.</h1>
+      <div style="width:72px; height:4px; background:var(--accent);"></div>
+      <p style="font:var(--text-body-lg); color:var(--text-secondary); margin:0; max-width:520px;">We turn raw matchday footage into professional social content — team lists, matchday posts, results, sponsor messages and photography, every week.</p>
+      <div style="display:flex; gap:16px; margin-top:8px;">
+        <a href="plans.html"><x-import component-from-global-scope="MatchLabMediaDesignSystem_4c2f90.Button" variant="solid" size="lg" hint-size="180px,56px">See Our Plans</x-import></a>
+        <a href="work.html"><x-import component-from-global-scope="MatchLabMediaDesignSystem_4c2f90.Button" variant="outline" size="lg" hint-size="180px,56px">See Our Work</x-import></a>
+      </div>
+    </div>
+  </section>
+
+  <section style="background:var(--surface-page); padding:96px 64px;">
+    <div style="margin-bottom:48px; max-width:640px;">
+      <x-import component-from-global-scope="MatchLabMediaDesignSystem_4c2f90.SectionHeading" eyebrow="What We Do" heading="Content Handled." supporting="Every week we deliver the graphics and photography your club needs to look professional across every platform." hint-size="100%,140px"></x-import>
+    </div>
+    <div style="display:grid; grid-template-columns:repeat(3, 1fr); gap:24px;">
+      <div style="background:var(--surface-card); border:1px solid var(--border-subtle); border-radius:var(--radius-lg); padding:var(--space-6); box-shadow:var(--shadow-card); display:flex; flex-direction:column; gap:12px;">
+        <span style="font:var(--text-label-sm); color:var(--accent); letter-spacing:var(--tracking-wider); text-transform:uppercase;">Matchday</span>
+        <h3 style="font:var(--text-display-md); color:var(--text-primary); text-transform:uppercase; margin:0;">Graphics.</h3>
+        <p style="font:var(--text-body-md); color:var(--text-secondary); margin:0;">Team lists, kick-off posts, live results and sponsor messages — built and posted on your schedule.</p>
+      </div>
+      <div style="background:var(--surface-card); border:1px solid var(--border-subtle); border-radius:var(--radius-lg); padding:var(--space-6); box-shadow:var(--shadow-card); display:flex; flex-direction:column; gap:12px;">
+        <span style="font:var(--text-label-sm); color:var(--accent); letter-spacing:var(--tracking-wider); text-transform:uppercase;">Photography</span>
+        <h3 style="font:var(--text-display-md); color:var(--text-primary); text-transform:uppercase; margin:0;">On The Sideline.</h3>
+        <p style="font:var(--text-body-md); color:var(--text-secondary); margin:0;">We're pitch-side every weekend, capturing the moments worth sharing — included in every package.</p>
+      </div>
+      <div style="background:var(--surface-card); border:1px solid var(--border-subtle); border-radius:var(--radius-lg); padding:var(--space-6); box-shadow:var(--shadow-card); display:flex; flex-direction:column; gap:12px;">
+        <span style="font:var(--text-label-sm); color:var(--accent); letter-spacing:var(--tracking-wider); text-transform:uppercase;">Professional Tier</span>
+        <h3 style="font:var(--text-display-md); color:var(--text-primary); text-transform:uppercase; margin:0;">Player Video.</h3>
+        <p style="font:var(--text-body-md); color:var(--text-secondary); margin:0;">Interactive player videos and highlight reels built around what's trending — for clubs ready for the full treatment.</p>
+      </div>
+    </div>
+  </section>
+
+  <section style="background:var(--surface-sunken); border-top:1px solid var(--border-subtle); border-bottom:1px solid var(--border-subtle); padding:96px 64px;">
+    <div style="display:flex; align-items:flex-end; justify-content:space-between; margin-bottom:40px; gap:24px; flex-wrap:wrap;">
+      <x-import component-from-global-scope="MatchLabMediaDesignSystem_4c2f90.SectionHeading" eyebrow="Our Work" heading="From The Weekend." supporting="A sample of the matchday content and photography we've produced for clubs this season." hint-size="100%,140px"></x-import>
+      <a href="work.html" style="font:var(--text-label-md); color:var(--accent); letter-spacing:var(--tracking-wide); text-transform:uppercase; white-space:nowrap;">See All Work →</a>
+    </div>
+    <div style="display:grid; grid-template-columns:repeat(4, 1fr); gap:20px;">
+      <img src="assets/work/week10-100games.jpg" alt="Club milestone graphic" style="width:100%; aspect-ratio:4/5; object-fit:cover; border-radius:var(--radius-md); border:1px solid var(--border-subtle);">
+      <img src="assets/work/week5-results.jpg" alt="Match results graphic" style="width:100%; aspect-ratio:4/5; object-fit:cover; border-radius:var(--radius-md); border:1px solid var(--border-subtle);">
+      <img src="assets/photo/photo-4.jpg" alt="Matchday photography" style="width: 100%; aspect-ratio: 4/5; object-fit: cover; border-radius: var(--radius-md); border: 1px solid var(--border-subtle)">
+      <img src="assets/work/eastside-blackferns.jpg" alt="Player feature graphic" style="width:100%; aspect-ratio:4/5; object-fit:cover; border-radius:var(--radius-md); border:1px solid var(--border-subtle);">
+    </div>
+  </section>
+
+  <section style="background:var(--surface-page); padding:96px 64px;">
+    <div style="margin-bottom:48px; max-width:640px;">
+      <x-import component-from-global-scope="MatchLabMediaDesignSystem_4c2f90.SectionHeading" eyebrow="Our Offers" heading="Pick Your Level." supporting="Every package includes photography. Scale up as your club grows." hint-size="100%,140px"></x-import>
+    </div>
+    <div style="display:grid; grid-template-columns:repeat(3, 1fr); gap:24px;">
+      <a href="plans.html" style="display:block; text-decoration:none;"><x-import component-from-global-scope="MatchLabMediaDesignSystem_4c2f90.OfferCard" name="Starter" tagline="Weekly essentials." features="{{ starterFeatures }}" cta-label="View Plans" hint-size="100%,320px"></x-import></a>
+      <a href="plans.html" style="display:block; text-decoration:none;"><x-import component-from-global-scope="MatchLabMediaDesignSystem_4c2f90.OfferCard" name="Semi-Professional" tagline="Matchday-ready, every week." features="{{ semiFeatures }}" featured="{{ true }}" cta-label="View Plans" hint-size="100%,320px"></x-import></a>
+      <a href="plans.html" style="display:block; text-decoration:none;"><x-import component-from-global-scope="MatchLabMediaDesignSystem_4c2f90.OfferCard" name="Professional" tagline="Full broadcast treatment." features="{{ proFeatures }}" cta-label="View Plans" hint-size="100%,320px"></x-import></a>
+    </div>
+  </section>
+
+  <footer style="background:var(--ml-black); border-top:1px solid var(--border-subtle); padding:64px;">
+    <div style="display:flex; justify-content:space-between; align-items:flex-end; flex-wrap:wrap; gap:32px;">
+      <div>
+        <div style="font:800 1.8rem/1 var(--font-display); color:var(--text-primary); text-transform:uppercase;">MatchLab<span style="color:var(--accent);">.</span></div>
+        <p style="font:var(--text-body-sm); color:var(--text-muted); margin-top:8px;">Quality. Professionalism. Loyalty.</p>
+      </div>
+      <div style="display:flex; gap:32px; font:var(--text-label-md); color:var(--text-secondary); letter-spacing:var(--tracking-wide); text-transform:uppercase;">
+        <a href="index.html" style="color:var(--text-secondary);">Home</a>
+        <a href="plans.html" style="color:var(--text-secondary);">Plans</a>
+        <a href="work.html" style="color:var(--text-secondary);">Work</a>
+      </div>
+      <a href="contact.html"><x-import component-from-global-scope="MatchLabMediaDesignSystem_4c2f90.Button" variant="solid" size="lg" hint-size="260px,56px">Start The Conversation</x-import></a>
+    </div>
+  </footer>
+
+</div>
+
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+class Component extends DCLogic {
+  renderVals() {
+    return {
+      starterFeatures: ['Team lists', 'Results each week', 'Photography'],
+      semiFeatures: ['Team lists', 'Matchday posts', 'Results', 'Sponsor messages', 'Photography'],
+      proFeatures: ['Team lists', 'Matchday posts', 'Results', 'Sponsor messages', 'Interactive player videos', 'Highlight reels', 'Photography'],
+    };
+  }
+}
+
+</script>
+<template id="__bundler_thumbnail"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200"><rect width="200" height="200" fill="#0a0b0d"/><text x="100" y="115" font-family="Georgia, serif" font-size="64" font-weight="800" fill="#e8a63d" text-anchor="middle">M.</text></svg></template>
+</body>
+</html>

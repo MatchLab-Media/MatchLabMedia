@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <link rel="stylesheet" href="_ds/matchlab-media-design-system-4c2f9014-1134-4e37-9caf-87a1db967c91/tokens/colors.css">
+  <link rel="stylesheet" href="_ds/matchlab-media-design-system-4c2f9014-1134-4e37-9caf-87a1db967c91/tokens/fonts.css">
+  <link rel="stylesheet" href="_ds/matchlab-media-design-system-4c2f9014-1134-4e37-9caf-87a1db967c91/tokens/typography.css">
+  <link rel="stylesheet" href="_ds/matchlab-media-design-system-4c2f9014-1134-4e37-9caf-87a1db967c91/tokens/spacing.css">
+  <link rel="stylesheet" href="_ds/matchlab-media-design-system-4c2f9014-1134-4e37-9caf-87a1db967c91/styles.css">
+  <script src="_ds/matchlab-media-design-system-4c2f9014-1134-4e37-9caf-87a1db967c91/_ds_bundle.js"></script>
+  <style>
+    * { box-sizing: border-box; }
+    html, body { margin: 0; }
+    body { background: var(--surface-page); font-family: var(--font-body); }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { color: var(--accent-hi); }
+    .contact-row { display: flex; align-items: baseline; gap: 20px; padding: 28px 0; border-bottom: 1px solid var(--border-subtle); }
+    .contact-row:last-child { border-bottom: none; }
+  </style>
+</helmet>
+
+<div style="position:relative; z-index:1; background:var(--surface-page);" data-screen-label="Contact">
+
+  <nav style="display:flex; align-items:center; justify-content:space-between; padding:24px 64px; border-bottom:1px solid var(--border-subtle); position:sticky; top:0; background:rgba(10,11,13,0.85); backdrop-filter:blur(8px); z-index:10;">
+    <a href="index.html" style="font:800 1.4rem/1 var(--font-display); color:var(--text-primary); text-transform:uppercase;">MatchLab<span style="color:var(--accent);">.</span></a>
+    <div style="display:flex; gap:32px; font:var(--text-label-md); color:var(--text-secondary); letter-spacing:var(--tracking-wide); text-transform:uppercase;">
+      <a href="index.html" style="color:var(--text-secondary);">Home</a>
+      <a href="plans.html" style="color:var(--text-secondary);">Plans</a>
+      <a href="work.html" style="color:var(--text-secondary);">Work</a>
+    </div>
+    <x-import component-from-global-scope="MatchLabMediaDesignSystem_4c2f90.Button" variant="outline" size="sm" disabled="{{ true }}" hint-size="100px,40px">Enquire</x-import>
+  </nav>
+
+  <section style="position:relative; overflow:hidden; background:var(--ml-black); padding:96px 64px 72px;">
+    <div style="position:absolute; inset:0; background:radial-gradient(ellipse 900px 500px at 15% 110%, rgba(200,53,61,0.30), transparent 60%), radial-gradient(ellipse 700px 400px at 85% -10%, rgba(232,166,61,0.14), transparent 60%);"></div>
+    <div style="position:relative; max-width:720px;">
+      <span style="font:var(--text-label-md); color:var(--ml-crimson-hi); letter-spacing:var(--tracking-wider); text-transform:uppercase;">Get In Touch</span>
+      <h1 style="font:var(--text-display-xl); color:var(--text-primary); text-transform:uppercase; margin:16px 0 0;">Kick Off.</h1>
+      <div style="width:72px; height:4px; background:var(--accent); margin-top:24px;"></div>
+      <p style="font:var(--text-body-lg); color:var(--text-secondary); margin:24px 0 0; max-width:560px;">Tell us about your club and we'll come back with the right package. Every enquiry gets a straight answer.</p>
+    </div>
+  </section>
+
+  <section style="background:var(--surface-page); padding:80px 64px 96px;">
+    <div style="display:grid; grid-template-columns:1.1fr 1fr; gap:64px; align-items:start;">
+      <div>
+        <x-import component-from-global-scope="MatchLabMediaDesignSystem_4c2f90.SectionHeading" eyebrow="Contact" heading="Reach Us." hint-size="100%,80px"></x-import>
+        <div style="margin-top:16px;">
+          <div class="contact-row">
+            <span style="font:var(--text-label-sm); color:var(--text-muted); letter-spacing:var(--tracking-wider); text-transform:uppercase; width:120px; flex-shrink:0;">Email</span>
+            <a href="mailto:murphykyledesign@gmail.com" style="font:var(--text-display-md); color:var(--text-primary);">murphykyledesign@gmail.com</a>
+          </div>
+          <div class="contact-row">
+            <span style="font:var(--text-label-sm); color:var(--text-muted); letter-spacing:var(--tracking-wider); text-transform:uppercase; width:120px; flex-shrink:0;">Phone</span>
+            <a href="tel:+61424598437" style="font:var(--text-display-md); color:var(--text-primary);">0424 598 437</a>
+          </div>
+          <div class="contact-row">
+            <span style="font:var(--text-label-sm); color:var(--text-muted); letter-spacing:var(--tracking-wider); text-transform:uppercase; width:120px; flex-shrink:0;">Instagram</span>
+            <a href="https://instagram.com/matchlab.media" target="_blank" rel="noopener" style="font:var(--text-display-md); color:var(--text-primary);">@matchlab.media</a>
+          </div>
+          <div class="contact-row">
+            <span style="font:var(--text-label-sm); color:var(--text-muted); letter-spacing:var(--tracking-wider); text-transform:uppercase; width:120px; flex-shrink:0;">Location</span>
+            <span style="font:var(--text-body-lg); color:var(--text-secondary); max-width:340px;">35 Queensbridge St, Southbank VIC 3006, Melbourne</span>
+          </div>
+        </div>
+      </div>
+
+      <div style="background:var(--surface-card); border:1px solid var(--border-subtle); border-radius:var(--radius-lg); padding:var(--space-6); box-shadow:var(--shadow-card); display:flex; flex-direction:column; gap:var(--space-4);">
+        <span style="font:var(--text-label-sm); color:var(--accent); letter-spacing:var(--tracking-wider); text-transform:uppercase;">Send An Enquiry</span>
+        <label style="display:flex; flex-direction:column; gap:6px; font:var(--text-label-sm); color:var(--text-secondary); text-transform:uppercase; letter-spacing:var(--tracking-wide);">
+          Club Name
+          <input id="contact-club" type="text" placeholder="Your club" style="background:var(--surface-raised); border:1px solid var(--border-subtle); border-radius:var(--radius-sm); padding:12px 14px; color:var(--text-primary); font:var(--text-body-md); font-family:var(--font-body);">
+        </label>
+        <label style="display:flex; flex-direction:column; gap:6px; font:var(--text-label-sm); color:var(--text-secondary); text-transform:uppercase; letter-spacing:var(--tracking-wide);">
+          Email
+          <input id="contact-email" type="email" placeholder="you@club.com" style="background:var(--surface-raised); border:1px solid var(--border-subtle); border-radius:var(--radius-sm); padding:12px 14px; color:var(--text-primary); font:var(--text-body-md); font-family:var(--font-body);">
+        </label>
+        <label style="display:flex; flex-direction:column; gap:6px; font:var(--text-label-sm); color:var(--text-secondary); text-transform:uppercase; letter-spacing:var(--tracking-wide);">
+          What do you need?
+          <textarea id="contact-message" rows="4" placeholder="Tell us about your club and what you're after" style="background:var(--surface-raised); border:1px solid var(--border-subtle); border-radius:var(--radius-sm); padding:12px 14px; color:var(--text-primary); font:var(--text-body-md); font-family:var(--font-body); resize:vertical;"></textarea>
+        </label>
+        <x-import component-from-global-scope="MatchLabMediaDesignSystem_4c2f90.Button" variant="solid" size="lg" onClick="{{ sendEnquiry }}" hint-size="100%,56px">Send Enquiry</x-import>
+        <span style="font:var(--text-body-sm); color:var(--text-muted);">Opens your email app, addressed to us, with your details filled in.</span>
+      </div>
+    </div>
+  </section>
+
+  <footer style="background:var(--ml-black); border-top:1px solid var(--border-subtle); padding:64px;">
+    <div style="display:flex; justify-content:space-between; align-items:flex-end; flex-wrap:wrap; gap:32px;">
+      <div>
+        <div style="font:800 1.8rem/1 var(--font-display); color:var(--text-primary); text-transform:uppercase;">MatchLab<span style="color:var(--accent);">.</span></div>
+        <p style="font:var(--text-body-sm); color:var(--text-muted); margin-top:8px;">Quality. Professionalism. Loyalty.</p>
+      </div>
+      <div style="display:flex; gap:32px; font:var(--text-label-md); color:var(--text-secondary); letter-spacing:var(--tracking-wide); text-transform:uppercase;">
+        <a href="index.html" style="color:var(--text-secondary);">Home</a>
+        <a href="plans.html" style="color:var(--text-secondary);">Plans</a>
+        <a href="work.html" style="color:var(--text-secondary);">Work</a>
+      </div>
+    </div>
+  </footer>
+
+</div>
+
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+class Component extends DCLogic {
+  renderVals() {
+    return {
+      sendEnquiry: () => {
+        const club = document.getElementById('contact-club')?.value.trim() || '';
+        const email = document.getElementById('contact-email')?.value.trim() || '';
+        const message = document.getElementById('contact-message')?.value.trim() || '';
+        const subject = `Enquiry from ${club || 'a new club'}`;
+        const bodyLines = [
+          club ? `Club: ${club}` : null,
+          email ? `Reply-to email: ${email}` : null,
+          '',
+          message || '(No message entered)',
+        ].filter((l) => l !== null);
+        const mailto = `mailto:murphykyledesign@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(bodyLines.join('\n'))}`;
+        window.location.href = mailto;
+      },
+    };
+  }
+}
+
+</script>
+<template id="__bundler_thumbnail"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200"><rect width="200" height="200" fill="#0a0b0d"/><text x="100" y="115" font-family="Georgia, serif" font-size="64" font-weight="800" fill="#e8a63d" text-anchor="middle">M.</text></svg></template>
+</body>
+</html>

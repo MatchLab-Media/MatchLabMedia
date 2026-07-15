@@ -1,0 +1,18 @@
+/* ===== MatchLab Media — Webfonts =====
+   NOTE: local Photoshop assets included Cocogoose Pro (Zetafonts, CC BY-NC /
+   trial) and PODIUM Sharp + Race Sport (personal-use-only trial fonts).
+   None are cleared for commercial client work, so this system substitutes
+   the closest free/commercial-safe Google Fonts with a similar punch:
+     Cocogoose Pro (bold condensed display)  -> Anton
+     Race Sport / PODIUM Sharp (stat/numeral)-> Barlow Condensed (600/700)
+     (body face)                              -> Raleway
+   Flagged to Murphy in readme.md — send over a licensed Cocogoose Pro
+   (or similar) webfont kit if the exact display face is wanted in production. */
+
+@import url('https://fonts.googleapis.com/css2?family=Anton&family=Barlow+Condensed:wght@500;600;700&family=Raleway:wght@100;400;500;600&display=swap');
+
+:root {
+  --font-display: 'Anton', 'Barlow Condensed', sans-serif;
+  --font-label: 'Barlow Condensed', sans-serif;
+  --font-body: 'Raleway', sans-serif;
+}

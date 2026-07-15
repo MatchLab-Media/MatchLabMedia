@@ -1,0 +1,56 @@
+/* ===== MatchLab Media — Color Tokens =====
+   Dark, moody base with team-color contrast injected as accents.
+   Base palette stays near-black/charcoal/off-white across every client;
+   the accent + accent-2 pair is what changes per team/sponsor. */
+
+:root {
+  /* ---- Base neutrals (fixed across all MatchLab work) ---- */
+  --ml-black: #0a0b0d;
+  --ml-charcoal: #16181c;
+  --ml-slate: #212429;
+  --ml-slate-2: #2b2e34;
+  --ml-line: #383b42;
+  --ml-line-strong: #4a4e57;
+
+  --ml-white: #f5f3ee;
+  --ml-white-dim: #cac8c2;
+  --ml-mute: #8c8e94;
+  --ml-mute-2: #616469;
+
+  /* ---- House accent (MatchLab's own signature — trophy gold) ---- */
+  --ml-gold: #e8a63d;
+  --ml-gold-hi: #f5c569;
+  --ml-gold-dim: #b9822f;
+
+  /* ---- Example team-contrast accents (swap per client) ---- */
+  --ml-crimson: #c8353d;
+  --ml-crimson-hi: #e2565e;
+  --ml-cobalt: #3b6fd1;
+  --ml-cobalt-hi: #6b95e6;
+  --ml-emerald: #2f9e63;
+  --ml-emerald-hi: #4bc684;
+
+  /* ---- Semantic aliases ---- */
+  --surface-page: var(--ml-black);
+  --surface-sunken: #060708;
+  --surface-card: var(--ml-charcoal);
+  --surface-raised: var(--ml-slate);
+  --surface-raised-2: var(--ml-slate-2);
+  --surface-overlay: rgba(10, 11, 13, 0.72);
+
+  --border-subtle: var(--ml-line);
+  --border-strong: var(--ml-line-strong);
+
+  --text-primary: var(--ml-white);
+  --text-secondary: var(--ml-white-dim);
+  --text-muted: var(--ml-mute);
+  --text-on-accent: var(--ml-black);
+
+  --accent: var(--ml-gold);
+  --accent-hi: var(--ml-gold-hi);
+  --accent-dim: var(--ml-gold-dim);
+
+  --status-live: var(--ml-crimson);
+  --status-win: var(--ml-emerald);
+  --status-info: var(--ml-cobalt);
+}

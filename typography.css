@@ -1,0 +1,18 @@
+/* ===== MatchLab Media — Type Scale ===== */
+:root {
+  --text-display-xl: 800 clamp(3rem, 6vw, 6.5rem)/0.95 var(--font-display);
+  --text-display-lg: 800 clamp(2.25rem, 4vw, 4rem)/0.98 var(--font-display);
+  --text-display-md: 800 clamp(1.75rem, 3vw, 2.75rem)/1 var(--font-display);
+
+  --text-label-lg: 600 1.25rem/1.1 var(--font-label);
+  --text-label-md: 600 1rem/1.15 var(--font-label);
+  --text-label-sm: 600 0.8rem/1.2 var(--font-label);
+
+  --text-body-lg: 400 1.15rem/1.55 var(--font-body);
+  --text-body-md: 400 1rem/1.6 var(--font-body);
+  --text-body-sm: 400 0.875rem/1.5 var(--font-body);
+
+  --tracking-tight: -0.01em;
+  --tracking-wide: 0.08em;
+  --tracking-wider: 0.16em;
+}
